@@ -1,0 +1,14 @@
+{
+  "label": "type",
+  "n_labelled": 100,
+  "flagged": {
+    "n": 60,
+    "human_agrees_with_given_label": 0.4666666666666667,
+    "human_agrees_with_model_suggestion": 0.5
+  },
+  "control": {
+    "n": 40,
+    "human_agrees_with_given_label": 0.7,
+    "human_agrees_with_model_suggestion": 0.7
+  }
+}

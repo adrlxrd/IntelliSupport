@@ -1,0 +1,396 @@
+{
+  "n_rows_after_filter": 11923,
+  "labels": {
+    "type": {
+      "exact_dup_conflicts": {
+        "texts_with_conflicting_labels": 0,
+        "share_of_duplicated_texts": null
+      },
+      "near_dup_disagreement": {
+        "0.8": 0.0,
+        "0.9": 0.0,
+        "0.95": 0.0
+      },
+      "classes": [
+        "Change",
+        "Incident",
+        "Problem",
+        "Request"
+      ],
+      "oof_accuracy": 0.815902038077665,
+      "majority_class_accuracy": 0.3893315440744779,
+      "unpredictable_from_text": false,
+      "confident_learning": {
+        "flagged": 1152,
+        "estimated_issue_rate": 0.14403600900225055,
+        "tickets_counted": 7998
+      },
+      "confident_joint": [
+        [
+          846,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2371,
+          747,
+          0
+        ],
+        [
+          0,
+          401,
+          1309,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          2320
+        ]
+      ],
+      "accuracy_by_confidence": [
+        {
+          "range": "0.0-0.4",
+          "n": 124,
+          "accuracy": 0.43548387096774194
+        },
+        {
+          "range": "0.4-0.5",
+          "n": 940,
+          "accuracy": 0.5585106382978723
+        },
+        {
+          "range": "0.5-0.6",
+          "n": 2652,
+          "accuracy": 0.6410256410256411
+        },
+        {
+          "range": "0.6-0.7",
+          "n": 2227,
+          "accuracy": 0.7669510552312528
+        },
+        {
+          "range": "0.7-0.8",
+          "n": 1697,
+          "accuracy": 0.8862698880377136
+        },
+        {
+          "range": "0.8-0.9",
+          "n": 1677,
+          "accuracy": 0.9731663685152058
+        },
+        {
+          "range": "0.9-1.0",
+          "n": 2606,
+          "accuracy": 0.9996162701458173
+        }
+      ],
+      "allowed_labels_for_review": [
+        "Change",
+        "Incident",
+        "Problem",
+        "Request"
+      ]
+    },
+    "priority": {
+      "exact_dup_conflicts": {
+        "texts_with_conflicting_labels": 0,
+        "share_of_duplicated_texts": null
+      },
+      "near_dup_disagreement": {
+        "0.8": 0.0,
+        "0.9": 0.0,
+        "0.95": 0.0
+      },
+      "classes": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "oof_accuracy": 0.560429422125304,
+      "majority_class_accuracy": 0.4153317118174956,
+      "unpredictable_from_text": false,
+      "confident_learning": {
+        "flagged": 3712,
+        "estimated_issue_rate": 0.3983687486585104,
+        "tickets_counted": 9318
+      },
+      "confident_joint": [
+        [
+          2125,
+          511,
+          951
+        ],
+        [
+          251,
+          1098,
+          519
+        ],
+        [
+          759,
+          721,
+          2383
+        ]
+      ],
+      "accuracy_by_confidence": [
+        {
+          "range": "0.0-0.4",
+          "n": 1962,
+          "accuracy": 0.37716615698267075
+        },
+        {
+          "range": "0.4-0.5",
+          "n": 5450,
+          "accuracy": 0.5155963302752293
+        },
+        {
+          "range": "0.5-0.6",
+          "n": 2923,
+          "accuracy": 0.644201163188505
+        },
+        {
+          "range": "0.6-0.7",
+          "n": 1105,
+          "accuracy": 0.7565610859728507
+        },
+        {
+          "range": "0.7-0.8",
+          "n": 391,
+          "accuracy": 0.8465473145780051
+        },
+        {
+          "range": "0.8-0.9",
+          "n": 88,
+          "accuracy": 0.9090909090909091
+        },
+        {
+          "range": "0.9-1.0",
+          "n": 4,
+          "accuracy": 0.5
+        }
+      ],
+      "allowed_labels_for_review": [
+        "high",
+        "low",
+        "medium"
+      ]
+    },
+    "queue": {
+      "exact_dup_conflicts": {
+        "texts_with_conflicting_labels": 0,
+        "share_of_duplicated_texts": null
+      },
+      "near_dup_disagreement": {
+        "0.8": 0.0,
+        "0.9": 0.0,
+        "0.95": 0.0
+      },
+      "classes": [
+        "Billing and Payments",
+        "Customer Service",
+        "General Inquiry",
+        "Human Resources",
+        "IT Support",
+        "Product Support",
+        "Returns and Exchanges",
+        "Sales and Pre-Sales",
+        "Service Outages and Maintenance",
+        "Technical Support"
+      ],
+      "oof_accuracy": 0.44728675668875284,
+      "majority_class_accuracy": 0.28616958819089156,
+      "unpredictable_from_text": false,
+      "confident_learning": {
+        "flagged": 4679,
+        "estimated_issue_rate": 0.5035514421007318,
+        "tickets_counted": 9292
+      },
+      "confident_joint": [
+        [
+          673,
+          168,
+          3,
+          1,
+          16,
+          16,
+          22,
+          25,
+          0,
+          47
+        ],
+        [
+          0,
+          673,
+          24,
+          2,
+          119,
+          230,
+          99,
+          53,
+          1,
+          224
+        ],
+        [
+          0,
+          15,
+          62,
+          0,
+          5,
+          25,
+          10,
+          3,
+          0,
+          11
+        ],
+        [
+          0,
+          21,
+          2,
+          81,
+          16,
+          20,
+          4,
+          3,
+          0,
+          10
+        ],
+        [
+          0,
+          144,
+          12,
+          2,
+          499,
+          78,
+          30,
+          11,
+          16,
+          286
+        ],
+        [
+          0,
+          287,
+          37,
+          7,
+          141,
+          733,
+          101,
+          53,
+          8,
+          400
+        ],
+        [
+          6,
+          76,
+          7,
+          2,
+          23,
+          65,
+          217,
+          13,
+          0,
+          53
+        ],
+        [
+          2,
+          41,
+          9,
+          0,
+          12,
+          32,
+          10,
+          124,
+          1,
+          15
+        ],
+        [
+          0,
+          35,
+          0,
+          0,
+          42,
+          4,
+          2,
+          5,
+          182,
+          40
+        ],
+        [
+          0,
+          393,
+          23,
+          2,
+          389,
+          369,
+          105,
+          59,
+          36,
+          1369
+        ]
+      ],
+      "accuracy_by_confidence": [
+        {
+          "range": "0.0-0.4",
+          "n": 10575,
+          "accuracy": 0.3890307328605201
+        },
+        {
+          "range": "0.4-0.5",
+          "n": 395,
+          "accuracy": 0.769620253164557
+        },
+        {
+          "range": "0.5-0.6",
+          "n": 199,
+          "accuracy": 0.8894472361809045
+        },
+        {
+          "range": "0.6-0.7",
+          "n": 184,
+          "accuracy": 0.9619565217391305
+        },
+        {
+          "range": "0.7-0.8",
+          "n": 200,
+          "accuracy": 0.97
+        },
+        {
+          "range": "0.8-0.9",
+          "n": 225,
+          "accuracy": 0.9866666666666667
+        },
+        {
+          "range": "0.9-1.0",
+          "n": 145,
+          "accuracy": 1.0
+        }
+      ],
+      "allowed_labels_for_review": [
+        "Billing and Payments",
+        "Customer Service",
+        "General Inquiry",
+        "Human Resources",
+        "IT Support",
+        "Product Support",
+        "Returns and Exchanges",
+        "Sales and Pre-Sales",
+        "Service Outages and Maintenance",
+        "Technical Support"
+      ]
+    }
+  },
+  "exact_duplicates": {
+    "texts_appearing_more_than_once": 0,
+    "rows_in_those_texts": 0
+  },
+  "n_unique_tickets": 11923,
+  "near_duplicates": {
+    "pairs": {
+      "0.8": 320,
+      "0.9": 52,
+      "0.95": 3
+    }
+  }
+}
